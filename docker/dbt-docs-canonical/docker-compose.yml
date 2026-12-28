@@ -1,3 +1,5 @@
+# Retired with the old system: Docker lists it as old-dbt-docs-canonical.
+name: old-dbt-docs-canonical
 services:
   dbt-docs-canonical:
     image: python:3.11-slim
