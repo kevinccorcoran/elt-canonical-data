@@ -1,3 +1,5 @@
+# Retired with the old system: Docker lists it as old-airflow.
+name: old-airflow
 x-airflow-common: &airflow-common
   build:
     context: ../..
